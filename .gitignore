@@ -1,0 +1,13 @@
+# Konfigurasi database
+config.php
+
+# File sementara
+*.log
+*.tmp
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Folder upload pribadi
+uploads/profiles/*
