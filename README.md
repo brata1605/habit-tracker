@@ -70,6 +70,6 @@ habit-tracker/
 
 ##  Pengembang
 
-**Brata1605**
+**Brata Setia Praja**
 
 Proyek ini dikembangkan sebagai bagian dari implementasi aplikasi manajemen kebiasaan dan tugas harian berbasis web.
