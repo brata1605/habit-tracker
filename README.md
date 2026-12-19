@@ -40,16 +40,30 @@ https://habitstraker.unaux.com/
 
 ```text
 habit-tracker/
+│
 ├── admin/
+│   ├── index.php
+│   ├── users.php
+│   └── profile_admin.php
+│
 ├── assets/
-├── user/
+│   ├── css/
+│   ├── img/
+│   └── js/
+│
 ├── uploads/
-├── config.php.contoh
-├── database.sql
+│
+├── user/
+│   ├── dashboard.php
+│   ├── projects.php
+│   ├── todos.php
+│   ├── history.php
+│   └── profile.php
+│
+├── config.php
 ├── index.php
-├── register.php
 ├── logout.php
-└── README.md
+└── register.php
 ```
 
 ## Instalasi
